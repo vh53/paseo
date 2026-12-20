@@ -1,0 +1,12 @@
+[
+  {
+    "action": "Copy path",
+    "clipboard": "<workspace>/ report.txt",
+    "contents": "selected"
+  },
+  {
+    "action": "Copy relative path",
+    "clipboard": " report.txt",
+    "contents": "selected"
+  }
+]
